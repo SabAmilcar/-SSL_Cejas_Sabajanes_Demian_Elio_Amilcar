@@ -1,0 +1,1 @@
+Se creara un archivo C que dira un simple mundo para ver si compila e instalamos todo bien.
